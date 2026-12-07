@@ -2,8 +2,10 @@
 
 This repo is Judge magazine's record: the fix file and corrections ledger (fixes/),
 every puzzle's state (puzzles.tsv), the reviewed puzzles (xd/), and reviewer notes
-(review-notes.md). The tools are in ../xword-ocr and ../blitz; see
-../blitz/MAINTAINING.md.
+(review-notes.md). The tools are in ../blitz and xword-ocr; the old pipeline's commands this repo was
+built with (task-packets, relink, import-reviews, volunteer-sync) are on xword-ocr's branch
+`0.x` since xword-ocr 1.0: run them from ../xword-ocr with `uv run --project ../xword-ocr-0.x
+xword-ocr ...`. See ../blitz/MAINTAINING.md.
 
 ## The goal: a correct xd file, with its proof visible
 
